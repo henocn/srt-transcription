@@ -6,7 +6,7 @@ from PySide6.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout, 
                                QLabel, QPushButton, QComboBox, QProgressBar, QFileDialog,
                                QCheckBox, QTextEdit, QMessageBox, QFrame)
 from PySide6.QtCore import QThread, Signal, Qt
-from PySide6.QtGui import QFont, QPalette, QColor
+from PySide6.QtGui import QFont, QPalette, QColor, QTextCursor
 import whisper
 
 
@@ -329,7 +329,7 @@ class TranscriptionApp(QMainWindow):
         self.log_text.append(message)
         # Scroll to bottom
         cursor = self.log_text.textCursor()
-        cursor.movePosition(cursor.End)
+        cursor.movePosition(QTextCursor.End)
         self.log_text.setTextCursor(cursor)
 
 

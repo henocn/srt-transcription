@@ -35,8 +35,6 @@ class TranscriptionWorker(QThread):
             subprocess.run(ffmpeg_cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
             self.progress_updated.emit(30, f"Chargement du modèle {self.model_name}...")
-
-            # Chargement du modèle
             model = whisper.load_model(self.model_name)
 
             results = {}
@@ -190,7 +188,7 @@ class TranscriptionApp(QMainWindow):
         layout.addLayout(lang_layout)
 
         # Bouton de transcription
-        self.transcribe_btn = QPushButton("🚀 Lancer la transcription")
+        self.transcribe_btn = QPushButton("Lancer la transcription")
         self.transcribe_btn.clicked.connect(self.start_transcription)
         self.transcribe_btn.setMinimumHeight(40)
         self.transcribe_btn.setFont(QFont("Arial", 12, QFont.Bold))

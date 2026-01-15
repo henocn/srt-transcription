@@ -3,3 +3,6 @@ openai-whisper>=20231117
 torch>=2.0.0
 numpy>=1.21.0
 tqdm>=4.64.0
+
+
+# pip install openai-whisper ffmpeg-python PySide6 tqdm

@@ -320,7 +320,7 @@ class TranscriptionApp(QMainWindow):
             self.log_message("Sauvegarde annulée par l'utilisateur")
 
     def srt_generation_finished(self):
-        self.log_message("✅ Tous les fichiers SRT ont été sauvegardés avec succès!")
+        self.log_message("Tous les fichiers SRT ont été sauvegardés avec succès!")
         QMessageBox.information(self, "Succès", "Les fichiers SRT ont été sauvegardés avec succès!")
 
     def log_message(self, message):

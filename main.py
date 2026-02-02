@@ -161,7 +161,7 @@ class TranscriptionApp(QMainWindow):
 
         self.model_combo = QComboBox()
         self.model_combo.addItems(["small", "medium", "large"])
-        self.model_combo.setCurrentText("medium")
+        self.model_combo.setCurrentText("small")
         model_layout.addWidget(self.model_combo)
 
         model_layout.addStretch()
